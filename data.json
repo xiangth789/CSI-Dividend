@@ -7,7 +7,7 @@
   "dividend_source": "Yahoo per-ticker corporate actions",
   "realtime_source": "Tencent Finance qt.gtimg.cn",
   "quote_valid_count": 51,
-  "updated_at": "2026-12-31 23:44:38",
+  "updated_at": "2027-01-01 15:51:04",
   "market_date": "2026-12-31",
   "index": {
     "close": 1.263,
@@ -52,9 +52,14 @@
       "score": 66,
       "div_yield": 4.184,
       "div_ttm": 0.4481,
-      "div_3y_avg_yield": 4.828,
-      "div_yield_premium": -0.644,
+      "div_3y_avg_yield": 4.49,
+      "div_yield_premium": -0.306,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.4481,
+          "yield": 4.134
+        },
         {
           "year": 2025,
           "cash": 0.414,
@@ -64,11 +69,6 @@
           "year": 2024,
           "cash": 0.408,
           "yield": 5.268
-        },
-        {
-          "year": 2023,
-          "cash": 0.395,
-          "yield": 5.149
         }
       ],
       "div_continuity": 3,
@@ -95,12 +95,17 @@
       "dd": 18.038,
       "mom": 0.929,
       "vol": 28.1,
-      "score": 80,
+      "score": 83,
       "div_yield": 6.05,
       "div_ttm": 1.38,
-      "div_3y_avg_yield": 5.658,
-      "div_yield_premium": 0.392,
+      "div_3y_avg_yield": 5.44,
+      "div_yield_premium": 0.61,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 1.38,
+          "yield": 5.72
+        },
         {
           "year": 2025,
           "cash": 1.2,
@@ -110,11 +115,6 @@
           "year": 2024,
           "cash": 1.2,
           "yield": 5.242
-        },
-        {
-          "year": 2023,
-          "cash": 1.25,
-          "yield": 6.372
         }
       ],
       "div_continuity": 3,
@@ -127,7 +127,7 @@
       "turnover": 0.92,
       "pe_ttm_live": 17.25,
       "pb_live": 20.7,
-      "div_score": 86,
+      "div_score": 91,
       "position_score": 76
     },
     {
@@ -144,9 +144,14 @@
       "score": 53,
       "div_yield": 4.112,
       "div_ttm": 0.22,
-      "div_3y_avg_yield": 4.639,
-      "div_yield_premium": -0.527,
+      "div_3y_avg_yield": 4.595,
+      "div_yield_premium": -0.483,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.22,
+          "yield": 4.322
+        },
         {
           "year": 2025,
           "cash": 0.22,
@@ -156,11 +161,6 @@
           "year": 2024,
           "cash": 0.185,
           "yield": 4.2
-        },
-        {
-          "year": 2023,
-          "cash": 0.164,
-          "yield": 4.454
         }
       ],
       "div_continuity": 3,
@@ -190,9 +190,14 @@
       "score": 70,
       "div_yield": 5.849,
       "div_ttm": 0.52,
-      "div_3y_avg_yield": 7.303,
-      "div_yield_premium": -1.453,
+      "div_3y_avg_yield": 6.963,
+      "div_yield_premium": -1.114,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.52,
+          "yield": 5.585
+        },
         {
           "year": 2025,
           "cash": 0.52,
@@ -202,11 +207,6 @@
           "year": 2024,
           "cash": 0.74,
           "yield": 10.073
-        },
-        {
-          "year": 2023,
-          "cash": 0.4,
-          "yield": 6.603
         }
       ],
       "div_continuity": 3,
@@ -236,9 +236,14 @@
       "score": 54,
       "div_yield": 4.237,
       "div_ttm": 0.5542,
-      "div_3y_avg_yield": 6.628,
-      "div_yield_premium": -2.392,
+      "div_3y_avg_yield": 6.159,
+      "div_yield_premium": -1.923,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.5542,
+          "yield": 4.782
+        },
         {
           "year": 2025,
           "cash": 0.5055,
@@ -248,11 +253,6 @@
           "year": 2024,
           "cash": 0.883,
           "yield": 9.128
-        },
-        {
-          "year": 2023,
-          "cash": 0.5339,
-          "yield": 6.189
         }
       ],
       "div_continuity": 3,
@@ -279,12 +279,17 @@
       "dd": 2.958,
       "mom": 3.056,
       "vol": 13.102,
-      "score": 70,
+      "score": 67,
       "div_yield": 5.016,
       "div_ttm": 0.609,
-      "div_3y_avg_yield": 5.537,
-      "div_yield_premium": -0.52,
+      "div_3y_avg_yield": 6.534,
+      "div_yield_premium": -1.518,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.609,
+          "yield": 5.39
+        },
         {
           "year": 2025,
           "cash": 0.598,
@@ -294,11 +299,6 @@
           "year": 2024,
           "cash": 0.965,
           "yield": 9.084
-        },
-        {
-          "year": 2023,
-          "cash": 0.285,
-          "yield": 2.398
         }
       ],
       "div_continuity": 3,
@@ -311,7 +311,7 @@
       "turnover": 0.72,
       "pe_ttm_live": 5.42,
       "pb_live": 11.09,
-      "div_score": 74,
+      "div_score": 68,
       "position_score": 66
     },
     {
@@ -325,12 +325,17 @@
       "dd": 1.598,
       "mom": 10.061,
       "vol": 16.515,
-      "score": 72,
+      "score": 70,
       "div_yield": 6.543,
       "div_ttm": 1.41,
-      "div_3y_avg_yield": 5.664,
-      "div_yield_premium": 0.879,
+      "div_3y_avg_yield": 6.261,
+      "div_yield_premium": 0.282,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 1.41,
+          "yield": 7.6
+        },
         {
           "year": 2025,
           "cash": 0.891,
@@ -340,11 +345,6 @@
           "year": 2024,
           "cash": 0.8968,
           "yield": 6.177
-        },
-        {
-          "year": 2023,
-          "cash": 0.7679,
-          "yield": 5.81
         }
       ],
       "div_continuity": 3,
@@ -357,7 +357,7 @@
       "turnover": 0.51,
       "pe_ttm_live": 6.66,
       "pb_live": 19.68,
-      "div_score": 93,
+      "div_score": 88,
       "position_score": 55
     },
     {
@@ -374,9 +374,14 @@
       "score": 56,
       "div_yield": 4.47,
       "div_ttm": 0.4439,
-      "div_3y_avg_yield": 6.492,
-      "div_yield_premium": -2.021,
+      "div_3y_avg_yield": 6.221,
+      "div_yield_premium": -1.751,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.4439,
+          "yield": 5.036
+        },
         {
           "year": 2025,
           "cash": 0.434,
@@ -386,11 +391,6 @@
           "year": 2024,
           "cash": 0.618,
           "yield": 8.72
-        },
-        {
-          "year": 2023,
-          "cash": 0.342,
-          "yield": 5.847
         }
       ],
       "div_continuity": 3,
@@ -417,12 +417,17 @@
       "dd": 20.46,
       "mom": 4.581,
       "vol": 22.493,
-      "score": 59,
+      "score": 62,
       "div_yield": 3.914,
       "div_ttm": 0.42,
-      "div_3y_avg_yield": 5.032,
-      "div_yield_premium": -1.117,
+      "div_3y_avg_yield": 4.313,
+      "div_yield_premium": -0.399,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.42,
+          "yield": 3.911
+        },
         {
           "year": 2025,
           "cash": 0.42,
@@ -432,11 +437,6 @@
           "year": 2024,
           "cash": 0.42,
           "yield": 4.796
-        },
-        {
-          "year": 2023,
-          "cash": 0.4,
-          "yield": 6.066
         }
       ],
       "div_continuity": 3,
@@ -449,7 +449,7 @@
       "turnover": 0.36,
       "pe_ttm_live": 17.13,
       "pb_live": 9.69,
-      "div_score": 44,
+      "div_score": 50,
       "position_score": 71
     },
     {
@@ -466,9 +466,14 @@
       "score": 68,
       "div_yield": 8.815,
       "div_ttm": 0.32,
-      "div_3y_avg_yield": 5.338,
-      "div_yield_premium": 3.477,
+      "div_3y_avg_yield": 6.096,
+      "div_yield_premium": 2.719,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.32,
+          "yield": 6.974
+        },
         {
           "year": 2025,
           "cash": 0.27,
@@ -478,11 +483,6 @@
           "year": 2024,
           "cash": 0.26,
           "yield": 5.572
-        },
-        {
-          "year": 2023,
-          "cash": 0.25,
-          "yield": 4.699
         }
       ],
       "div_continuity": 3,
@@ -509,12 +509,17 @@
       "dd": 7.415,
       "mom": 2.636,
       "vol": 20.319,
-      "score": 85,
+      "score": 83,
       "div_yield": 7.628,
       "div_ttm": 3.0,
-      "div_3y_avg_yield": 6.126,
-      "div_yield_premium": 1.502,
+      "div_3y_avg_yield": 6.81,
+      "div_yield_premium": 0.818,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 3.0,
+          "yield": 7.687
+        },
         {
           "year": 2025,
           "cash": 3.0,
@@ -524,11 +529,6 @@
           "year": 2024,
           "cash": 2.38,
           "yield": 5.877
-        },
-        {
-          "year": 2023,
-          "cash": 2.0,
-          "yield": 5.635
         }
       ],
       "div_continuity": 3,
@@ -541,7 +541,7 @@
       "turnover": 0.79,
       "pe_ttm_live": 8.88,
       "pb_live": 35.67,
-      "div_score": 98,
+      "div_score": 94,
       "position_score": 74
     },
     {
@@ -558,9 +558,14 @@
       "score": 35,
       "div_yield": 3.516,
       "div_ttm": 0.25,
-      "div_3y_avg_yield": 5.193,
-      "div_yield_premium": -1.677,
+      "div_3y_avg_yield": 4.864,
+      "div_yield_premium": -1.348,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.25,
+          "yield": 2.75
+        },
         {
           "year": 2025,
           "cash": 0.43,
@@ -570,11 +575,6 @@
           "year": 2024,
           "cash": 0.57,
           "yield": 6.906
-        },
-        {
-          "year": 2023,
-          "cash": 0.35,
-          "yield": 3.737
         }
       ],
       "div_continuity": 3,
@@ -604,9 +604,14 @@
       "score": 52,
       "div_yield": 4.175,
       "div_ttm": 0.5641,
-      "div_3y_avg_yield": 5.881,
-      "div_yield_premium": -1.705,
+      "div_3y_avg_yield": 5.206,
+      "div_yield_premium": -1.031,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.5641,
+          "yield": 4.837
+        },
         {
           "year": 2025,
           "cash": 0.5206,
@@ -616,11 +621,6 @@
           "year": 2024,
           "cash": 0.47,
           "yield": 5.843
-        },
-        {
-          "year": 2023,
-          "cash": 0.4907,
-          "yield": 6.86
         }
       ],
       "div_continuity": 3,
@@ -647,12 +647,17 @@
       "dd": 5.242,
       "mom": 4.732,
       "vol": 20.756,
-      "score": 71,
+      "score": 69,
       "div_yield": 4.933,
       "div_ttm": 1.07,
-      "div_3y_avg_yield": 4.903,
-      "div_yield_premium": 0.03,
+      "div_3y_avg_yield": 5.407,
+      "div_yield_premium": -0.474,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 1.07,
+          "yield": 5.24
+        },
         {
           "year": 2025,
           "cash": 1.1,
@@ -662,11 +667,6 @@
           "year": 2024,
           "cash": 1.3,
           "yield": 5.88
-        },
-        {
-          "year": 2023,
-          "cash": 0.7,
-          "yield": 3.728
         }
       ],
       "div_continuity": 3,
@@ -679,7 +679,7 @@
       "turnover": 0.38,
       "pe_ttm_live": 17.77,
       "pb_live": 19.6,
-      "div_score": 79,
+      "div_score": 73,
       "position_score": 65
     },
     {
@@ -696,9 +696,14 @@
       "score": 51,
       "div_yield": 3.938,
       "div_ttm": 0.51,
-      "div_3y_avg_yield": 5.531,
-      "div_yield_premium": -1.592,
+      "div_3y_avg_yield": 4.973,
+      "div_yield_premium": -1.035,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.51,
+          "yield": 4.489
+        },
         {
           "year": 2025,
           "cash": 0.47,
@@ -708,11 +713,6 @@
           "year": 2024,
           "cash": 0.45,
           "yield": 5.007
-        },
-        {
-          "year": 2023,
-          "cash": 0.43,
-          "yield": 6.162
         }
       ],
       "div_continuity": 3,
@@ -742,9 +742,14 @@
       "score": 72,
       "div_yield": 4.858,
       "div_ttm": 0.171,
-      "div_3y_avg_yield": 6.448,
-      "div_yield_premium": -1.59,
+      "div_3y_avg_yield": 6.122,
+      "div_yield_premium": -1.264,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.171,
+          "yield": 4.748
+        },
         {
           "year": 2025,
           "cash": 0.198,
@@ -754,11 +759,6 @@
           "year": 2024,
           "cash": 0.346,
           "yield": 9.008
-        },
-        {
-          "year": 2023,
-          "cash": 0.214,
-          "yield": 5.728
         }
       ],
       "div_continuity": 3,
@@ -785,12 +785,17 @@
       "dd": 9.017,
       "mom": 19.831,
       "vol": 41.935,
-      "score": 68,
+      "score": 64,
       "div_yield": 5.581,
       "div_ttm": 1.74,
-      "div_3y_avg_yield": 4.923,
-      "div_yield_premium": 0.658,
+      "div_3y_avg_yield": 6.035,
+      "div_yield_premium": -0.455,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 1.74,
+          "yield": 6.408
+        },
         {
           "year": 2025,
           "cash": 2.09,
@@ -800,11 +805,6 @@
           "year": 2024,
           "cash": 1.3,
           "yield": 3.907
-        },
-        {
-          "year": 2023,
-          "cash": 0.88,
-          "yield": 3.071
         }
       ],
       "div_continuity": 3,
@@ -817,7 +817,7 @@
       "turnover": 0.78,
       "pe_ttm_live": 15.83,
       "pb_live": 28.29,
-      "div_score": 87,
+      "div_score": 77,
       "position_score": 53
     },
     {
@@ -834,9 +834,14 @@
       "score": 62,
       "div_yield": 4.407,
       "div_ttm": 0.45,
-      "div_3y_avg_yield": 5.287,
-      "div_yield_premium": -0.88,
+      "div_3y_avg_yield": 5.334,
+      "div_yield_premium": -0.926,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.45,
+          "yield": 4.667
+        },
         {
           "year": 2025,
           "cash": 0.62,
@@ -846,11 +851,6 @@
           "year": 2024,
           "cash": 0.38,
           "yield": 4.795
-        },
-        {
-          "year": 2023,
-          "cash": 0.35,
-          "yield": 4.527
         }
       ],
       "div_continuity": 3,
@@ -877,12 +877,17 @@
       "dd": 28.648,
       "mom": -6.994,
       "vol": 23.355,
-      "score": 55,
+      "score": 58,
       "div_yield": 4.066,
       "div_ttm": 1.292,
-      "div_3y_avg_yield": 5.315,
-      "div_yield_premium": -1.25,
+      "div_3y_avg_yield": 4.396,
+      "div_yield_premium": -0.331,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 1.292,
+          "yield": 3.829
+        },
         {
           "year": 2025,
           "cash": 1.2712,
@@ -892,11 +897,6 @@
           "year": 2024,
           "cash": 1.2769,
           "yield": 4.584
-        },
-        {
-          "year": 2023,
-          "cash": 1.2176,
-          "yield": 6.586
         }
       ],
       "div_continuity": 3,
@@ -909,7 +909,7 @@
       "turnover": 1.2,
       "pe_ttm_live": 10.85,
       "pb_live": 28.32,
-      "div_score": 46,
+      "div_score": 52,
       "position_score": 62
     },
     {
@@ -923,12 +923,17 @@
       "dd": 27.009,
       "mom": 6.197,
       "vol": 27.581,
-      "score": 82,
+      "score": 81,
       "div_yield": 8.09,
       "div_ttm": 0.61,
-      "div_3y_avg_yield": 4.623,
-      "div_yield_premium": 3.468,
+      "div_3y_avg_yield": 6.597,
+      "div_yield_premium": 1.493,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.61,
+          "yield": 7.46
+        },
         {
           "year": 2025,
           "cash": 0.45,
@@ -938,11 +943,6 @@
           "year": 2024,
           "cash": 0.5,
           "yield": 6.852
-        },
-        {
-          "year": 2023,
-          "cash": 0.12,
-          "yield": 1.537
         }
       ],
       "div_continuity": 3,
@@ -955,7 +955,7 @@
       "turnover": 0.91,
       "pe_ttm_live": 28.92,
       "pb_live": 6.75,
-      "div_score": 99,
+      "div_score": 95,
       "position_score": 69
     },
     {
@@ -969,12 +969,17 @@
       "dd": 2.384,
       "mom": 8.702,
       "vol": 17.306,
-      "score": 60,
+      "score": 62,
       "div_yield": 4.354,
       "div_ttm": 0.3209,
-      "div_3y_avg_yield": 5.796,
-      "div_yield_premium": -1.442,
+      "div_3y_avg_yield": 5.021,
+      "div_yield_premium": -0.666,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.3209,
+          "yield": 4.701
+        },
         {
           "year": 2025,
           "cash": 0.3046,
@@ -984,11 +989,6 @@
           "year": 2024,
           "cash": 0.2885,
           "yield": 5.743
-        },
-        {
-          "year": 2023,
-          "cash": 0.2714,
-          "yield": 7.027
         }
       ],
       "div_continuity": 3,
@@ -1001,7 +1001,7 @@
       "turnover": 0.88,
       "pe_ttm_live": 6.45,
       "pb_live": 6.72,
-      "div_score": 54,
+      "div_score": 60,
       "position_score": 64
     },
     {
@@ -1018,9 +1018,14 @@
       "score": 79,
       "div_yield": 6.026,
       "div_ttm": 0.42,
-      "div_3y_avg_yield": 6.016,
-      "div_yield_premium": 0.01,
+      "div_3y_avg_yield": 5.808,
+      "div_yield_premium": 0.218,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.42,
+          "yield": 6.244
+        },
         {
           "year": 2025,
           "cash": 0.405,
@@ -1030,11 +1035,6 @@
           "year": 2024,
           "cash": 0.384,
           "yield": 5.75
-        },
-        {
-          "year": 2023,
-          "cash": 0.383,
-          "yield": 6.868
         }
       ],
       "div_continuity": 3,
@@ -1064,9 +1064,14 @@
       "score": 73,
       "div_yield": 4.795,
       "div_ttm": 0.21,
-      "div_3y_avg_yield": 5.391,
-      "div_yield_premium": -0.596,
+      "div_3y_avg_yield": 5.478,
+      "div_yield_premium": -0.684,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.21,
+          "yield": 4.775
+        },
         {
           "year": 2025,
           "cash": 0.3,
@@ -1076,11 +1081,6 @@
           "year": 2024,
           "cash": 0.2,
           "yield": 4.872
-        },
-        {
-          "year": 2023,
-          "cash": 0.2,
-          "yield": 4.513
         }
       ],
       "div_continuity": 3,
@@ -1110,9 +1110,14 @@
       "score": 64,
       "div_yield": 4.194,
       "div_ttm": 0.604,
-      "div_3y_avg_yield": 4.867,
-      "div_yield_premium": -0.673,
+      "div_3y_avg_yield": 4.593,
+      "div_yield_premium": -0.399,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.604,
+          "yield": 4.576
+        },
         {
           "year": 2025,
           "cash": 0.523,
@@ -1122,11 +1127,6 @@
           "year": 2024,
           "cash": 0.547,
           "yield": 5.141
-        },
-        {
-          "year": 2023,
-          "cash": 0.428,
-          "yield": 5.398
         }
       ],
       "div_continuity": 3,
@@ -1156,9 +1156,14 @@
       "score": 55,
       "div_yield": 1.735,
       "div_ttm": 0.11,
-      "div_3y_avg_yield": 6.2,
-      "div_yield_premium": -4.465,
+      "div_3y_avg_yield": 4.94,
+      "div_yield_premium": -3.205,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.11,
+          "yield": 1.537
+        },
         {
           "year": 2025,
           "cash": 0.3,
@@ -1168,11 +1173,6 @@
           "year": 2024,
           "cash": 0.46,
           "yield": 8.658
-        },
-        {
-          "year": 2023,
-          "cash": 0.29,
-          "yield": 5.317
         }
       ],
       "div_continuity": 3,
@@ -1202,9 +1202,14 @@
       "score": 59,
       "div_yield": 3.214,
       "div_ttm": 0.17,
-      "div_3y_avg_yield": 5.385,
-      "div_yield_premium": -2.171,
+      "div_3y_avg_yield": 4.252,
+      "div_yield_premium": -1.038,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.17,
+          "yield": 2.97
+        },
         {
           "year": 2025,
           "cash": 0.3,
@@ -1214,11 +1219,6 @@
           "year": 2024,
           "cash": 0.33,
           "yield": 5.073
-        },
-        {
-          "year": 2023,
-          "cash": 0.37,
-          "yield": 6.369
         }
       ],
       "div_continuity": 3,
@@ -1248,9 +1248,14 @@
       "score": 53,
       "div_yield": 3.987,
       "div_ttm": 0.38,
-      "div_3y_avg_yield": 5.895,
-      "div_yield_premium": -1.908,
+      "div_3y_avg_yield": 5.784,
+      "div_yield_premium": -1.797,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.38,
+          "yield": 4.4
+        },
         {
           "year": 2025,
           "cash": 0.41,
@@ -1260,11 +1265,6 @@
           "year": 2024,
           "cash": 0.59,
           "yield": 7.993
-        },
-        {
-          "year": 2023,
-          "cash": 0.33,
-          "yield": 4.732
         }
       ],
       "div_continuity": 3,
@@ -1291,12 +1291,17 @@
       "dd": 3.155,
       "mom": 8.481,
       "vol": 16.193,
-      "score": 58,
+      "score": 61,
       "div_yield": 4.528,
       "div_ttm": 0.278,
-      "div_3y_avg_yield": 5.969,
-      "div_yield_premium": -1.442,
+      "div_3y_avg_yield": 5.386,
+      "div_yield_premium": -0.859,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.278,
+          "yield": 5.092
+        },
         {
           "year": 2025,
           "cash": 0.32,
@@ -1306,11 +1311,6 @@
           "year": 2024,
           "cash": 0.32,
           "yield": 5.801
-        },
-        {
-          "year": 2023,
-          "cash": 0.31,
-          "yield": 6.841
         }
       ],
       "div_continuity": 3,
@@ -1323,7 +1323,7 @@
       "turnover": 1.39,
       "pe_ttm_live": 6.07,
       "pb_live": 5.64,
-      "div_score": 59,
+      "div_score": 65,
       "position_score": 57
     },
     {
@@ -1337,12 +1337,17 @@
       "dd": 7.291,
       "mom": 16.778,
       "vol": 22.036,
-      "score": 57,
+      "score": 54,
       "div_yield": 4.218,
       "div_ttm": 0.96,
-      "div_3y_avg_yield": 4.598,
-      "div_yield_premium": -0.38,
+      "div_3y_avg_yield": 5.286,
+      "div_yield_premium": -1.068,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.96,
+          "yield": 4.857
+        },
         {
           "year": 2025,
           "cash": 1.21,
@@ -1352,11 +1357,6 @@
           "year": 2024,
           "cash": 0.91,
           "yield": 4.803
-        },
-        {
-          "year": 2023,
-          "cash": 0.51,
-          "yield": 2.792
         }
       ],
       "div_continuity": 3,
@@ -1369,7 +1369,7 @@
       "turnover": 0.25,
       "pe_ttm_live": 17.07,
       "pb_live": 20.65,
-      "div_score": 58,
+      "div_score": 52,
       "position_score": 56
     },
     {
@@ -1386,9 +1386,14 @@
       "score": 77,
       "div_yield": 5.054,
       "div_ttm": 0.467,
-      "div_3y_avg_yield": 4.895,
-      "div_yield_premium": 0.159,
+      "div_3y_avg_yield": 4.766,
+      "div_yield_premium": 0.288,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.467,
+          "yield": 5.016
+        },
         {
           "year": 2025,
           "cash": 0.464,
@@ -1398,11 +1403,6 @@
           "year": 2024,
           "cash": 0.4407,
           "yield": 4.336
-        },
-        {
-          "year": 2023,
-          "cash": 0.434,
-          "yield": 5.402
         }
       ],
       "div_continuity": 3,
@@ -1432,9 +1432,14 @@
       "score": 48,
       "div_yield": 4.082,
       "div_ttm": 0.396,
-      "div_3y_avg_yield": 6.108,
-      "div_yield_premium": -2.026,
+      "div_3y_avg_yield": 5.779,
+      "div_yield_premium": -1.697,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.396,
+          "yield": 4.816
+        },
         {
           "year": 2025,
           "cash": 0.3602,
@@ -1444,11 +1449,6 @@
           "year": 2024,
           "cash": 0.5086,
           "yield": 7.798
-        },
-        {
-          "year": 2023,
-          "cash": 0.329,
-          "yield": 5.803
         }
       ],
       "div_continuity": 3,
@@ -1478,9 +1478,14 @@
       "score": 50,
       "div_yield": 3.399,
       "div_ttm": 0.2359,
-      "div_3y_avg_yield": 5.871,
-      "div_yield_premium": -2.472,
+      "div_3y_avg_yield": 5.076,
+      "div_yield_premium": -1.677,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.2359,
+          "yield": 3.841
+        },
         {
           "year": 2025,
           "cash": 0.3518,
@@ -1490,11 +1495,6 @@
           "year": 2024,
           "cash": 0.2364,
           "yield": 5.063
-        },
-        {
-          "year": 2023,
-          "cash": 0.232,
-          "yield": 6.226
         }
       ],
       "div_continuity": 3,
@@ -1521,12 +1521,17 @@
       "dd": 3.415,
       "mom": -1.119,
       "vol": 16.315,
-      "score": 48,
+      "score": 51,
       "div_yield": 3.525,
       "div_ttm": 0.2492,
-      "div_3y_avg_yield": 4.53,
-      "div_yield_premium": -1.005,
+      "div_3y_avg_yield": 4.333,
+      "div_yield_premium": -0.808,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.2492,
+          "yield": 3.955
+        },
         {
           "year": 2025,
           "cash": 0.266,
@@ -1536,11 +1541,6 @@
           "year": 2024,
           "cash": 0.22,
           "yield": 4.64
-        },
-        {
-          "year": 2023,
-          "cash": 0.186,
-          "yield": 4.546
         }
       ],
       "div_continuity": 3,
@@ -1553,7 +1553,7 @@
       "turnover": 0.94,
       "pe_ttm_live": 7.01,
       "pb_live": 6.41,
-      "div_score": 41,
+      "div_score": 47,
       "position_score": 54
     },
     {
@@ -1570,9 +1570,14 @@
       "score": 48,
       "div_yield": 3.464,
       "div_ttm": 0.4039,
-      "div_3y_avg_yield": 6.062,
-      "div_yield_premium": -2.598,
+      "div_3y_avg_yield": 5.256,
+      "div_yield_premium": -1.792,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.4039,
+          "yield": 3.91
+        },
         {
           "year": 2025,
           "cash": 0.5888,
@@ -1582,11 +1587,6 @@
           "year": 2024,
           "cash": 0.4,
           "yield": 5.367
-        },
-        {
-          "year": 2023,
-          "cash": 0.389,
-          "yield": 6.328
         }
       ],
       "div_continuity": 3,
@@ -1616,9 +1616,14 @@
       "score": 59,
       "div_yield": 4.495,
       "div_ttm": 2.016,
-      "div_3y_avg_yield": 5.219,
-      "div_yield_premium": -0.724,
+      "div_3y_avg_yield": 5.166,
+      "div_yield_premium": -0.671,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 2.016,
+          "yield": 5.041
+        },
         {
           "year": 2025,
           "cash": 2.0,
@@ -1628,11 +1633,6 @@
           "year": 2024,
           "cash": 1.972,
           "yield": 5.797
-        },
-        {
-          "year": 2023,
-          "cash": 1.738,
-          "yield": 5.199
         }
       ],
       "div_continuity": 3,
@@ -1662,9 +1662,14 @@
       "score": 37,
       "div_yield": 2.884,
       "div_ttm": 0.34,
-      "div_3y_avg_yield": 6.11,
-      "div_yield_premium": -3.226,
+      "div_3y_avg_yield": 4.852,
+      "div_yield_premium": -1.968,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.34,
+          "yield": 2.418
+        },
         {
           "year": 2025,
           "cash": 0.41,
@@ -1674,11 +1679,6 @@
           "year": 2024,
           "cash": 0.83,
           "yield": 8.799
-        },
-        {
-          "year": 2023,
-          "cash": 0.5,
-          "yield": 6.191
         }
       ],
       "div_continuity": 3,
@@ -1705,12 +1705,17 @@
       "dd": 2.567,
       "mom": 15.146,
       "vol": 20.416,
-      "score": 61,
+      "score": 58,
       "div_yield": 4.569,
       "div_ttm": 4.3,
-      "div_3y_avg_yield": 4.825,
-      "div_yield_premium": -0.256,
+      "div_3y_avg_yield": 5.026,
+      "div_yield_premium": -0.457,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 4.3,
+          "yield": 5.18
+        },
         {
           "year": 2025,
           "cash": 4.0,
@@ -1720,11 +1725,6 @@
           "year": 2024,
           "cash": 3.0,
           "yield": 4.533
-        },
-        {
-          "year": 2023,
-          "cash": 2.5,
-          "yield": 4.576
         }
       ],
       "div_continuity": 3,
@@ -1737,7 +1737,7 @@
       "turnover": 0.52,
       "pe_ttm_live": 14.84,
       "pb_live": 85.69,
-      "div_score": 72,
+      "div_score": 66,
       "position_score": 52
     },
     {
@@ -1751,12 +1751,17 @@
       "dd": 47.885,
       "mom": -8.609,
       "vol": 25.284,
-      "score": 63,
+      "score": 61,
       "div_yield": 6.21,
       "div_ttm": 0.4285,
-      "div_3y_avg_yield": 4.687,
-      "div_yield_premium": 1.523,
+      "div_3y_avg_yield": 4.893,
+      "div_yield_premium": 1.317,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.4285,
+          "yield": 4.848
+        },
         {
           "year": 2025,
           "cash": 0.426,
@@ -1766,11 +1771,6 @@
           "year": 2024,
           "cash": 0.596,
           "yield": 5.796
-        },
-        {
-          "year": 2023,
-          "cash": 0.4,
-          "yield": 4.23
         }
       ],
       "div_continuity": 3,
@@ -1783,7 +1783,7 @@
       "turnover": 0.62,
       "pe_ttm_live": 19.99,
       "pb_live": 6.26,
-      "div_score": 96,
+      "div_score": 92,
       "position_score": 36
     },
     {
@@ -1800,9 +1800,14 @@
       "score": 45,
       "div_yield": 3.767,
       "div_ttm": 0.3364,
-      "div_3y_avg_yield": 6.44,
-      "div_yield_premium": -2.673,
+      "div_3y_avg_yield": 5.718,
+      "div_yield_premium": -1.951,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.3364,
+          "yield": 4.59
+        },
         {
           "year": 2025,
           "cash": 0.5353,
@@ -1812,11 +1817,6 @@
           "year": 2024,
           "cash": 0.375,
           "yield": 5.387
-        },
-        {
-          "year": 2023,
-          "cash": 0.373,
-          "yield": 6.756
         }
       ],
       "div_continuity": 3,
@@ -1846,9 +1846,14 @@
       "score": 52,
       "div_yield": 3.596,
       "div_ttm": 0.32,
-      "div_3y_avg_yield": 5.985,
-      "div_yield_premium": -2.389,
+      "div_3y_avg_yield": 5.179,
+      "div_yield_premium": -1.583,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.32,
+          "yield": 4.088
+        },
         {
           "year": 2025,
           "cash": 0.4494,
@@ -1858,11 +1863,6 @@
           "year": 2024,
           "cash": 0.3064,
           "yield": 5.352
-        },
-        {
-          "year": 2023,
-          "cash": 0.3035,
-          "yield": 6.506
         }
       ],
       "div_continuity": 3,
@@ -1889,12 +1889,17 @@
       "dd": 6.464,
       "mom": 12.073,
       "vol": 19.906,
-      "score": 77,
+      "score": 75,
       "div_yield": 5.524,
       "div_ttm": 0.2718,
-      "div_3y_avg_yield": 4.758,
-      "div_yield_premium": 0.767,
+      "div_3y_avg_yield": 5.186,
+      "div_yield_premium": 0.339,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.2718,
+          "yield": 5.741
+        },
         {
           "year": 2025,
           "cash": 0.2715,
@@ -1904,11 +1909,6 @@
           "year": 2024,
           "cash": 0.2715,
           "yield": 4.922
-        },
-        {
-          "year": 2023,
-          "cash": 0.2527,
-          "yield": 4.457
         }
       ],
       "div_continuity": 3,
@@ -1921,7 +1921,7 @@
       "turnover": 0.55,
       "pe_ttm_live": 6.87,
       "pb_live": 4.41,
-      "div_score": 86,
+      "div_score": 82,
       "position_score": 69
     },
     {
@@ -1938,9 +1938,14 @@
       "score": 72,
       "div_yield": 4.837,
       "div_ttm": 0.6458,
-      "div_3y_avg_yield": 4.685,
-      "div_yield_premium": 0.152,
+      "div_3y_avg_yield": 4.742,
+      "div_yield_premium": 0.095,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.6458,
+          "yield": 4.513
+        },
         {
           "year": 2025,
           "cash": 0.7072,
@@ -1950,11 +1955,6 @@
           "year": 2024,
           "cash": 0.5647,
           "yield": 4.213
-        },
-        {
-          "year": 2023,
-          "cash": 0.7,
-          "yield": 4.342
         }
       ],
       "div_continuity": 3,
@@ -1984,9 +1984,14 @@
       "score": 44,
       "div_yield": 4.357,
       "div_ttm": 0.2,
-      "div_3y_avg_yield": 5.167,
-      "div_yield_premium": -0.81,
+      "div_3y_avg_yield": 4.795,
+      "div_yield_premium": -0.437,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.2,
+          "yield": 2.92
+        },
         {
           "year": 2025,
           "cash": 0.4,
@@ -1996,11 +2001,6 @@
           "year": 2024,
           "cash": 0.4,
           "yield": 6.691
-        },
-        {
-          "year": 2023,
-          "cash": 0.25,
-          "yield": 4.038
         }
       ],
       "div_continuity": 3,
@@ -2030,9 +2030,14 @@
       "score": 71,
       "div_yield": 4.863,
       "div_ttm": 0.2091,
-      "div_3y_avg_yield": 5.358,
-      "div_yield_premium": -0.495,
+      "div_3y_avg_yield": 5.502,
+      "div_yield_premium": -0.639,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.2091,
+          "yield": 5.06
+        },
         {
           "year": 2025,
           "cash": 0.2727,
@@ -2042,11 +2047,6 @@
           "year": 2024,
           "cash": 0.1727,
           "yield": 4.905
-        },
-        {
-          "year": 2023,
-          "cash": 0.1636,
-          "yield": 4.629
         }
       ],
       "div_continuity": 3,
@@ -2076,9 +2076,14 @@
       "score": 66,
       "div_yield": 4.907,
       "div_ttm": 0.5,
-      "div_3y_avg_yield": 4.977,
-      "div_yield_premium": -0.07,
+      "div_3y_avg_yield": 5.168,
+      "div_yield_premium": -0.261,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.5,
+          "yield": 5.333
+        },
         {
           "year": 2025,
           "cash": 0.6,
@@ -2088,11 +2093,6 @@
           "year": 2024,
           "cash": 0.5,
           "yield": 4.684
-        },
-        {
-          "year": 2023,
-          "cash": 0.5,
-          "yield": 4.76
         }
       ],
       "div_continuity": 3,
@@ -2119,12 +2119,17 @@
       "dd": 3.311,
       "mom": 6.375,
       "vol": 21.048,
-      "score": 69,
+      "score": 67,
       "div_yield": 6.015,
       "div_ttm": 0.3513,
-      "div_3y_avg_yield": 5.08,
-      "div_yield_premium": 0.935,
+      "div_3y_avg_yield": 5.542,
+      "div_yield_premium": 0.473,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.3513,
+          "yield": 6.69
+        },
         {
           "year": 2025,
           "cash": 0.2616,
@@ -2134,11 +2139,6 @@
           "year": 2024,
           "cash": 0.261,
           "yield": 5.245
-        },
-        {
-          "year": 2023,
-          "cash": 0.2579,
-          "yield": 5.305
         }
       ],
       "div_continuity": 3,
@@ -2151,7 +2151,7 @@
       "turnover": 0.24,
       "pe_ttm_live": 7.72,
       "pb_live": 5.33,
-      "div_score": 89,
+      "div_score": 85,
       "position_score": 53
     },
     {
@@ -2168,9 +2168,14 @@
       "score": 73,
       "div_yield": 4.818,
       "div_ttm": 2.73,
-      "div_3y_avg_yield": 5.031,
-      "div_yield_premium": -0.213,
+      "div_3y_avg_yield": 4.929,
+      "div_yield_premium": -0.11,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 2.73,
+          "yield": 4.828
+        },
         {
           "year": 2025,
           "cash": 2.57,
@@ -2180,11 +2185,6 @@
           "year": 2024,
           "cash": 2.43,
           "yield": 5.349
-        },
-        {
-          "year": 2023,
-          "cash": 2.43,
-          "yield": 5.136
         }
       ],
       "div_continuity": 3,
@@ -2214,9 +2214,14 @@
       "score": 71,
       "div_yield": 4.745,
       "div_ttm": 0.41,
-      "div_3y_avg_yield": 4.516,
-      "div_yield_premium": 0.229,
+      "div_3y_avg_yield": 4.791,
+      "div_yield_premium": -0.046,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.41,
+          "yield": 4.933
+        },
         {
           "year": 2025,
           "cash": 0.41,
@@ -2226,11 +2231,6 @@
           "year": 2024,
           "cash": 0.4,
           "yield": 4.914
-        },
-        {
-          "year": 2023,
-          "cash": 0.32,
-          "yield": 4.108
         }
       ],
       "div_continuity": 3,
@@ -2260,9 +2260,14 @@
       "score": 67,
       "div_yield": 4.423,
       "div_ttm": 4.7112,
-      "div_3y_avg_yield": 4.439,
-      "div_yield_premium": -0.017,
+      "div_3y_avg_yield": 4.534,
+      "div_yield_premium": -0.112,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 4.7112,
+          "yield": 4.829
+        },
         {
           "year": 2025,
           "cash": 4.7941,
@@ -2272,11 +2277,6 @@
           "year": 2024,
           "cash": 4.5638,
           "yield": 4.383
-        },
-        {
-          "year": 2023,
-          "cash": 4.2043,
-          "yield": 4.544
         }
       ],
       "div_continuity": 3,
@@ -2306,9 +2306,14 @@
       "score": 47,
       "div_yield": 3.364,
       "div_ttm": 0.2597,
-      "div_3y_avg_yield": 5.801,
-      "div_yield_premium": -2.437,
+      "div_3y_avg_yield": 4.877,
+      "div_yield_premium": -1.513,
       "div_years": [
+        {
+          "year": 2026,
+          "cash": 0.2597,
+          "yield": 3.764
+        },
         {
           "year": 2025,
           "cash": 0.3614,
@@ -2318,11 +2323,6 @@
           "year": 2024,
           "cash": 0.2309,
           "yield": 5.146
-        },
-        {
-          "year": 2023,
-          "cash": 0.2222,
-          "yield": 6.535
         }
       ],
       "div_continuity": 3,
